@@ -418,9 +418,9 @@
               },
               "buy_rsi": {
                 "type": "IntParameter",
-                "low": 28,
-                "high": 58,
-                "default": 43,
+                "low": 23,
+                "high": 53,
+                "default": 38,
                 "optimize": true
               }
             },
