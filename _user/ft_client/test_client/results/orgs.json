@@ -196,7 +196,7 @@
               "choices": [
                 "NONE"
               ],
-              "default": "NONE",
+              "default": "MACD",
               "optimize": true
             },
             "buy_fast_dema": {
@@ -269,9 +269,9 @@
             },
             "buy_rsi": {
               "type": "IntParameter",
-              "low": 23,
-              "high": 53,
-              "default": 38,
+              "low": 16,
+              "high": 46,
+              "default": 31,
               "optimize": true
             }
           },
@@ -341,9 +341,9 @@
             },
             "stop_duration": {
               "type": "IntParameter",
-              "low": 88,
-              "high": 118,
-              "default": 103,
+              "low": 83,
+              "high": 113,
+              "default": 98,
               "optimize": true
             },
             "trade_limit": {
