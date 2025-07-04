@@ -345,7 +345,7 @@
                 "choices": [
                   "NONE"
                 ],
-                "default": "NONE",
+                "default": "MACD, TTM",
                 "optimize": true
               },
               "buy_fast_dema": {
@@ -356,7 +356,7 @@
                   "13",
                   "21"
                 ],
-                "default": "13",
+                "default": "5",
                 "optimize": true
               },
               "buy_fib_level": {
@@ -370,6 +370,13 @@
                 "default": "0.618",
                 "optimize": true
               },
+              "buy_rsi": {
+                "type": "IntParameter",
+                "low": 0,
+                "high": 70,
+                "default": 35,
+                "optimize": true
+              },
               "buy_slow_ema": {
                 "type": "CategoricalParameter",
                 "choices": [
@@ -378,28 +385,28 @@
                   "89",
                   "144"
                 ],
-                "default": "34",
+                "default": "55",
                 "optimize": true
               },
               "buy_stoch_osc": {
                 "type": "IntParameter",
                 "low": 0,
-                "high": 58,
-                "default": 29,
+                "high": 6,
+                "default": 3,
                 "optimize": true
               },
               "buy_swing_period": {
                 "type": "IntParameter",
-                "low": 0,
-                "high": 100,
-                "default": 50,
+                "low": 37,
+                "high": 137,
+                "default": 87,
                 "optimize": true
               },
               "period": {
                 "type": "IntParameter",
                 "low": 0,
-                "high": 28,
-                "default": 14,
+                "high": 32,
+                "default": 16,
                 "optimize": true
               },
               "smoothD": {
@@ -412,15 +419,8 @@
               "smoothK": {
                 "type": "IntParameter",
                 "low": 0,
-                "high": 4,
-                "default": 2,
-                "optimize": true
-              },
-              "buy_rsi": {
-                "type": "IntParameter",
-                "low": 0,
-                "high": 2,
-                "default": 1,
+                "high": 6,
+                "default": 3,
                 "optimize": true
               }
             },
